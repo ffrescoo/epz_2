@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="uk">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>COCOMO Basic Model</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <main class="card">
+    <h1>COCOMO Basic Model</h1>
+
+    <div class="row">
+      <label for="txtCodeSize">Розмір коду (KSLOC):</label>
+      <input id="txtCodeSize" type="number" min="1" value="400" />
+    </div>
+
+    <div class="row">
+      <label for="cmbProjectType">Тип проєкту:</label>
+      <select id="cmbProjectType">
+        <option value="Organic">Organic</option>
+        <option value="Semi_detached">Semi-detached</option>
+        <option value="Embedded" selected>Embedded</option>
+      </select>
+    </div>
+
+    <div class="row">
+      <button id="btnGetData">Розрахувати</button>
+    </div>
+
+    <div class="results">
+      <p><strong>Трудомісткість:</strong> <span id="lblEfforts"></span></p>
+      <p><strong>Час розробки:</strong> <span id="lblTimeTo"></span></p>
+      <p><strong>Кількість розробників:</strong> <span id="lblDevelopers"></span></p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
